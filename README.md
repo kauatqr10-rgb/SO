@@ -113,26 +113,36 @@ ___
 
 é um sistema operacional de tempo real (RTOS) leve e de código aberto desenvolvido pela Huawei para dispositivos da Internet das Coisas (IoT).
 
-### Principais características
-
 - Tamanho reduzido
 - Compatibilidade e conectividade
 - Código aberto
 - Baixo consumo e resposta rápida
 
-___
+---
 
-# Code para o terminal do linux
+# CLI:
 
-- PWD: se localizar.
+Command-Line Interface - interface de Linha de Comandos. O sistema é controlado por meio de comandos emitidos em um prompt.
+
+# GUI:
+
+Graphical User Interface - Interface Gráfica.
+
+---
+
+# Code para Terminal Linux
+
+- pwd: se localizar.
   
-- LS: oq tem onde vc esta.
+- ls: oq tem onde vc esta.
   
-- ECHO: escrever dentro de um arquivo de texto.
+- echo: escrever dentro de um arquivo de texto.
   
-- TOUCH: criar arquivo.
+- touch: criar arquivo.
   
-- CAT: abrir arquivo.
+- cat: abrir arquivo.
   
-- MKDIR: criar uma pasta.                               
+- mkdir: criar uma pasta.
+
+---
 
