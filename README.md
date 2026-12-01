@@ -124,15 +124,15 @@ ___
 
 # Code para o terminal do linux
 
-- pwd: se localizar.
+- PWD: se localizar.
   
-- ls: oq tem onde vc esta.
+- LS: oq tem onde vc esta.
   
-- echo: escrever dentro de um arquivo de texto.
+- ECHO: escrever dentro de um arquivo de texto.
   
-- touch: criar arquivo.
+- TOUCH: criar arquivo.
   
-- cat: abrir arquivo.
+- CAT: abrir arquivo.
   
-- mkdir: criar uma pasta.                               
+- MKDIR: criar uma pasta.                               
 
